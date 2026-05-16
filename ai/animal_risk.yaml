@@ -1,0 +1,33 @@
+high:
+  - elephant
+  - tiger
+  - leopard
+  - lion
+  - jaguar
+  - panther
+  - puma
+  - wolf
+  - hyena
+  - crocodile
+  - rhino
+  - hippopotamus
+  - polar_bear
+  - brown_bear
+  - black_bear
+  - wild_boar
+  - gorilla
+medium:
+  - bison
+  - moose
+  - nilgai
+  - kangaroo
+  - fox
+  - badger
+  - porcuine
+  - deer
+  - python
+low:
+  - cats
+  - cow
+  - dog
+  - humans

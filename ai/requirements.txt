@@ -1,0 +1,6 @@
+ultralytics==8.3.3
+opencv-python==4.10.0.84
+numpy==1.26.4
+PyYAML==6.0.2
+roboflow==1.1.58
+pillow-heif==0.18.0

@@ -1,0 +1,42 @@
+names:
+- badger
+- bison
+- black_bear
+- brown_bear
+- cats
+- cow
+- crocodile
+- deer
+- dog
+- elephant
+- fox
+- gorilla
+- hippopotamus
+- humans
+- hyena
+- jaguar
+- kangaroo
+- leopard
+- lion
+- moose
+- nilgai
+- panther
+- polar_bear
+- porcuine
+- puma
+- python
+- rhino
+- tiger
+- wild_boar
+- wolf
+nc: 30
+roboflow:
+  license: CC BY 4.0
+  project: animal_detection-nrhvp
+  url: https://universe.roboflow.com/animaldetection-nfowv/animal_detection-nrhvp/dataset/8
+  version: 8
+  workspace: animaldetection-nfowv
+test: E:\my_project\dataset\test\images
+train: E:\my_project\dataset\train\images
+val: E:\my_project\dataset\valid\images
+path: E:\my_project\dataset
